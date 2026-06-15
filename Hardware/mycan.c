@@ -31,8 +31,8 @@ void MYCAN_Init(void)
     CAN_FilterInitTypeDef CAN_FilterInitStructure;
     CAN_FilterInitStructure.CAN_FilterActivation=ENABLE;
     CAN_FilterInitStructure.CAN_FilterFIFOAssignment=CAN_Filter_FIFO0;
-    CAN_FilterInitStructure.CAN_FilterIdHigh=0x398<<5;
-    CAN_FilterInitStructure.CAN_FilterIdLow=0x0000;
+    CAN_FilterInitStructure.CAN_FilterIdHigh=0x003<<5;
+    CAN_FilterInitStructure.CAN_FilterIdLow=0x0777<<5;
     CAN_FilterInitStructure.CAN_FilterMaskIdHigh=0x0000;
     CAN_FilterInitStructure.CAN_FilterMaskIdLow=0x0000;
     CAN_FilterInitStructure.CAN_FilterMode=CAN_FilterMode_IdList;
